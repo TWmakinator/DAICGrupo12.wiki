@@ -1,0 +1,1 @@
+Consideramos que debido a la estructura del proyecto, la wiki no es necesaria ya que se especifica la totalidad de las funcionalidades tanto en el README como en los vídeos y documentos complementarios del proyecto.
